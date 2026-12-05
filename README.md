@@ -2,7 +2,6 @@
 ### Olá! Eu sou Raphael Pedro 🖐️
 [![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)](https://raphaelpedro-portfolio.vercel.app/#inicio)
 [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Raphaelmsp)
-![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)
 
 ![Raphaelmsp GitHub stats](https://github-stats-extended.vercel.app/api?username=Raphaelmsp&show_icons=true&theme=dracula)
  
